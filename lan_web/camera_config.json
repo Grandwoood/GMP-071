@@ -1,0 +1,9 @@
+{
+    "camera_url": "rtsp://192.168.2.55/stream1",
+    "username": "",
+    "password": "",
+    "record_path": "C:\\Users\\prog\\Desktop\\ПРОЕКТЫ\\ГМП_ТУТ\\Web_v1.0\\videos",
+    "snapshots_path": "C:\\Users\\prog\\Desktop\\ПРОЕКТЫ\\ГМП_ТУТ\\Web_v1.0\\snapshots",
+    "codec": "mp4v",
+    "recording_duration": 600
+}
